@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Catch">
+<style>
+@media (prefers-reduced-motion:no-preference){.turn{transform-origin:48px 48px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+</style>
+<g stroke="#ffc050" stroke-width="4.5"><circle cx="48" cy="48" r="36" opacity=".23"/><g class="turn"><path d="M48 12A36 36 0 0 1 84 48M48 84A36 36 0 0 1 12 48"/><circle cx="73.46" cy="73.46" r="3"/><circle cx="22.54" cy="22.54" r="3"/></g><path d="M40 33 63 48 40 63Z" fill="#ffc050"/></g>
+</svg>

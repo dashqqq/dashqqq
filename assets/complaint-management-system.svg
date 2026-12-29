@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 130" role="img" aria-label="Complaint Management System — Assign support tickets and record how each issue was fixed.">
+<title>Complaint Management System — Assign support tickets and record how each issue was fixed.</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .caret{animation:blink 1.25s steps(1) infinite}
+ .z{animation:sleep 4s linear infinite}
+ .play{animation:slide 5s linear infinite}
+ .rec{animation:pulse 2s ease-in-out infinite}
+ .eq{animation:pulse .95s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+ .needle{animation:rotate 6s ease-in-out infinite;transform-origin:0px 0px}
+ .tick{stroke-dasharray:39;animation:tick 6s ease -2s infinite}
+ .traffic{animation:blink 2.1s steps(1) infinite}
+ @keyframes blink{55%{opacity:0}}
+ @keyframes sleep{0%,100%{opacity:0}40%,70%{opacity:1}100%{transform:translate(7px,-9px)}}
+ @keyframes slide{0%{transform:translateX(0)}92%,100%{transform:translateX(59px)}}
+ @keyframes pulse{50%{opacity:.55;transform:scaleY(.37)}}
+ @keyframes rotate{0%,100%{transform:rotate(0deg)}38%{transform:rotate(-50deg)}64%{transform:rotate(15deg)}}
+ @keyframes tick{0%,8%{stroke-dashoffset:39}25%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-39}}
+}</style>
+<defs><linearGradient id="bg"><stop stop-color="#06150f"/><stop offset=".5" stop-color="#0b2217"/><stop offset="1" stop-color="#06150f"/></linearGradient><pattern id="scan" width="2" height="4" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="1" fill="#010f0a" opacity=".22"/></pattern></defs>
+<rect x="0" y="0" width="1080" height="130" fill="url(#bg)" />
+<path d="M64 1H1016" stroke="#27533b" stroke-width="1.6" fill="none" stroke-dasharray="7 6"/><text x="64" y="49" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="28" font-weight="400" fill="#9aff98" ><tspan fill="#7bca9e">$ cat </tspan><tspan fill="#9aff98" font-weight="700">complaint-management-system</tspan><tspan fill="#7bca9e">/README.md</tspan></text><text x="64" y="91" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="23" font-weight="400" fill="#dafbd4" >Assign support tickets and record how each issue was fixed.</text><g transform="translate(941 64)"><path d="M-26 -28h52v58h-52zM-18 21h36" stroke="#7bca9e" stroke-width="3" fill="none" /><rect x="-12" y="-33" width="24" height="11" fill="#9aff98" /><path d="M-15 -3l10 10L13 -12" stroke="#9aff98" stroke-width="4" fill="none" class="tick"/></g><path d="M997 51l18 -18m-16 0h16v16" stroke="#7bca9e" stroke-width="2.8" fill="none" />
+<rect x="0" y="0" width="1080" height="130" fill="url(#scan)" />
+</svg>

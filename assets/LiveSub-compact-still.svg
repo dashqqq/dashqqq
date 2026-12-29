@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 166" role="img" aria-label="LiveSub — Get English subtitles for audio playing on your Windows PC.">
+<title>LiveSub — Get English subtitles for audio playing on your Windows PC.</title>
+
+<defs><linearGradient id="bg"><stop stop-color="#06150f"/><stop offset=".5" stop-color="#0b2217"/><stop offset="1" stop-color="#06150f"/></linearGradient><pattern id="scan" width="2" height="4" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="1" fill="#010f0a" opacity=".22"/></pattern></defs>
+<rect x="0" y="0" width="660" height="166" fill="url(#bg)" />
+<path d="M30 1H630" stroke="#27533b" stroke-width="1.6" fill="none" stroke-dasharray="7 6"/><text x="30" y="51" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="400" fill="#9aff98" ><tspan fill="#7bca9e">$ cat </tspan><tspan fill="#9aff98" font-weight="700">LiveSub</tspan><tspan fill="#7bca9e">/README.md</tspan></text><text x="30" y="97" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="400" fill="#dafbd4" >Get English subtitles for audio</text><text x="30" y="131" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="400" fill="#dafbd4" >playing on your Windows PC.</text><path d="M604 49l21 -21m-18 0h18v18" stroke="#7bca9e" stroke-width="3" fill="none" />
+<rect x="0" y="0" width="660" height="166" fill="url(#scan)" />
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 166" role="img" aria-label="dash — Browse with Bo the cat. Idle tabs sleep to free up memory.">
+<title>dash — Browse with Bo the cat. Idle tabs sleep to free up memory.</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+ .caret{animation:blink 1.25s steps(1) infinite}
+ .z{animation:sleep 4s linear infinite}
+ .play{animation:slide 5s linear infinite}
+ .rec{animation:pulse 2s ease-in-out infinite}
+ .eq{animation:pulse .95s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+ .needle{animation:rotate 6s ease-in-out infinite;transform-origin:0px 0px}
+ .tick{stroke-dasharray:39;animation:tick 6s ease -2s infinite}
+ .traffic{animation:blink 2.1s steps(1) infinite}
+ @keyframes blink{55%{opacity:0}}
+ @keyframes sleep{0%,100%{opacity:0}40%,70%{opacity:1}100%{transform:translate(7px,-9px)}}
+ @keyframes slide{0%{transform:translateX(0)}92%,100%{transform:translateX(59px)}}
+ @keyframes pulse{50%{opacity:.55;transform:scaleY(.37)}}
+ @keyframes rotate{0%,100%{transform:rotate(0deg)}38%{transform:rotate(-50deg)}64%{transform:rotate(15deg)}}
+ @keyframes tick{0%,8%{stroke-dashoffset:39}25%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-39}}
+}</style>
+<defs><linearGradient id="bg"><stop stop-color="#06150f"/><stop offset=".5" stop-color="#0b2217"/><stop offset="1" stop-color="#06150f"/></linearGradient><pattern id="scan" width="2" height="4" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="2" height="1" fill="#010f0a" opacity=".22"/></pattern></defs>
+<rect x="0" y="0" width="660" height="166" fill="url(#bg)" />
+<path d="M30 1H630" stroke="#27533b" stroke-width="1.6" fill="none" stroke-dasharray="7 6"/><text x="30" y="51" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="400" fill="#9aff98" ><tspan fill="#7bca9e">$ cat </tspan><tspan fill="#9aff98" font-weight="700">dash</tspan><tspan fill="#7bca9e">/README.md</tspan></text><text x="30" y="97" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="400" fill="#dafbd4" >Browse with Bo the cat. Idle tabs</text><text x="30" y="131" font-family="Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="26" font-weight="400" fill="#dafbd4" >sleep to free up memory.</text><path d="M604 49l21 -21m-18 0h18v18" stroke="#7bca9e" stroke-width="3" fill="none" />
+<rect x="0" y="0" width="660" height="166" fill="url(#scan)" />
+</svg>

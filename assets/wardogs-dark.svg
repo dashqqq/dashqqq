@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Wardogs Field Manual">
-<style>
-@media (prefers-reduced-motion:no-preference){.north{transform-origin:48px 48px;animation:aim 7s ease-in-out infinite}@keyframes aim{35%{transform:rotate(-44deg)}65%{transform:rotate(13deg)}}}
-</style>
-<g stroke="#5abaff" stroke-width="4.5"><circle cx="48" cy="48" r="35"/><path d="M48 7v12m0 58v12M7 48h12m58 0h12"/><g class="north"><path d="M62 26 54 54 34 70 42 42Z"/><path d="M62 26 54 54 42 42Z" fill="#5abaff"/></g></g>
-</svg>

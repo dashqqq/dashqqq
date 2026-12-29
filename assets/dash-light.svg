@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="dash">
-<style>
-@media (prefers-reduced-motion:no-preference){.eyes{transform-origin:48px 60px;animation:blink 5s infinite}@keyframes blink{0%,92%,98%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}}
-</style>
-<g stroke="#d83b3e" stroke-width="4.5"><rect x="8" y="14" width="80" height="68" rx="13"/><path d="M9 32H87M19 23h1m8 0h1"/><path d="M29 59V43l11 7q8-2 16 0l11-7v16c0 17-38 17-38 0Z"/><path class="eyes" d="M41 58v3m14-3v3"/></g>
-</svg>
